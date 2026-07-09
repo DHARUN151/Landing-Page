@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>TechNova</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <h1>Learn Web Development Easily</h1>
+
+    <p>
+        Build modern websites using HTML, CSS and JavaScript.
+    </p>
+
+    <button onclick="scrollToForm()">
+        Get Started
+    </button>
+
+</section>
+
+<!-- Features -->
+<section class="features" id="features">
+
+    <div class="card">
+        <h3>📚 Easy Learning</h3>
+        <p>Simple lessons for beginners.</p>
+    </div>
+
+    <div class="card">
+        <h3>💻 Projects</h3>
+        <p>Build real-world projects.</p>
+    </div>
+
+    <div class="card">
+        <h3>🚀 Fast</h3>
+        <p>Learn by practicing.</p>
+    </div>
+
+</section>
+
+<!-- Subscribe Section -->
+<section class="subscribe" id="subscribe">
+
+    <h2>Join Our Newsletter</h2>
+
+    <form id="subscribeForm">
+
+        <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+        >
+
+        <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+        >
+
+        <button type="submit">
+            Subscribe
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <p>
+        © 2026 TechNova. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

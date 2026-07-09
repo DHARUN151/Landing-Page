@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#222;
+    color:white;
+    padding:15px 60px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:white;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    padding:12px 25px;
+    background:#0077ff;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hero button:hover{
+    background:#005ecc;
+}
+
+/* Features */
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Subscribe */
+
+.subscribe{
+    background:white;
+    width:400px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.subscribe input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.subscribe button{
+    width:100%;
+    padding:12px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.subscribe button:hover{
+    background:darkgreen;
+}
+
+#message{
+    margin-top:20px;
+    color:green;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:15px;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .subscribe{
+        width:90%;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+}
